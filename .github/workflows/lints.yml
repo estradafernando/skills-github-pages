@@ -14,7 +14,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
-      - run: npx markdownlint-cli2 "**/*.md" "#node_modules" "#_site" "#vendor"
+      - run: npx markdownlint-cli2 "**/*.md" "#node_modules" "#_site" "#vendor" "#.github"
 
   javascript:
     runs-on: ubuntu-latest
