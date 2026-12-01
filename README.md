@@ -1,8 +1,6 @@
+# 🎉 Congratulations estradafernando! 🎉
 <!-- markdownlint-disable MD033 -->
 <div align="center">
-
-# 🎉 Congratulations estradafernando! 🎉
-
 <img src="https://octodex.github.com/images/welcometocat.png" height="200px" alt="welcome"/>
 
 ## 🌟 You've successfully completed the exercise! 🌟 ##
