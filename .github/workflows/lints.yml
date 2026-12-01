@@ -1,0 +1,52 @@
+name: Validar sitio
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  markdown:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npx markdownlint-cli2 "**/*.md" "#node_modules" "#_site" "#vendor"
+
+  javascript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npx eslint "**/*.js"
+
+  css:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npx stylelint "**/*.css" --allow-empty-input
+
+  enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - run: bundle exec jekyll build --baseurl /skills-github-pages
+      - run: >-
+          bundle exec htmlproofer ./_site
+          --disable-external
+          --assume-extension
+          --swap-urls '^/skills-github-pages/:/'
