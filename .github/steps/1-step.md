@@ -1,4 +1,4 @@
-## Step 1: Enable GitHub Pages
+# Step 1: Enable GitHub Pages
 
 ### 📖 Theory: What is GitHub Pages?
 
