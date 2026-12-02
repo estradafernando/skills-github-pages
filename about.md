@@ -4,7 +4,7 @@ title: Acerca de
 permalink: /acerca/
 ---
 
-# Acerca de
+## Acerca de
 
 Esta es mi nueva página.
 

@@ -1,0 +1,62 @@
+name: Validar sitio
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  markdown:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npx markdownlint-cli2 "**/*.md" "#node_modules" "#_site" "#vendor" "#.github"
+
+  javascript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npx eslint --no-error-on-unmatched-pattern "**/*.js"
+
+  css:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npx stylelint "**/*.css" --config ./stylelint.config.mjs --allow-empty-input
+      
+  enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+
+      - run: bundle exec jekyll build --baseurl /skills-github-pages
+
+      - name: Validar enlaces internos
+        run: |
+          bundle exec ruby <<'RUBY'
+          require "html-proofer"
+
+          HTMLProofer.check_directory(
+            "./_site",
+            disable_external: true,
+            assume_extension: true,
+            swap_urls: { %r{\A/skills-github-pages/} => "/" }
+          ).run
+          RUBY

@@ -1,14 +1,17 @@
 ---
 title: Paisajes
+permalink: /paisajes/
 ---
 
 [Regresar]({{ '/' | relative_url }})
 
-<h3>Ciudad Juárez</h3>
+## Ciudad Juárez
+
 ![Atardecer](./fotos/atardecer.jpeg)
 
-<h3>Atardecer en Ciudad Juárez</h3>
+## Atardecer en Ciudad Juárez
+
+<!-- markdownlint-disable-next-line MD013 -->
 ![Atardecer en Ciudad Juárez]({{ '/fotos/atardecer-en-ciudad-juarez.jpeg' | relative_url }})
 
 [Regresar]({{ '/' | relative_url }})
-
