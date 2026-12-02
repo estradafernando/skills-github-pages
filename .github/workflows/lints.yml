@@ -45,8 +45,15 @@ jobs:
           ruby-version: '3.3'
           bundler-cache: true
       - run: bundle exec jekyll build --baseurl /skills-github-pages
-      - run: >-
-          bundle exec htmlproofer 
-          --disable-external
-          --assume-extension
-          --swap-urls '^/skills-github-pages/:/' ./_site
+      - name: Validar enlaces internos
+        run: |
+          bundle exec ruby <<'RUBY'
+          require "html-proofer"
+
+          HTMLProofer.check_directory(
+            "./_site",
+            disable_external: true,
+            assume_extension: true,
+            swap_urls: { %r{\A/skills-github-pages/} => "/" }
+          ).run
+          RUBY
