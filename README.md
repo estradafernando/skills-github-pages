@@ -3,9 +3,9 @@
 <div align="center">
 <img src="https://octodex.github.com/images/welcometocat.png" height="200px" alt="welcome"/>
 
-## 🌟 You've successfully completed the exercise! 🌟 ##
+## 🌟 You've successfully completed the exercise! 🌟 
 
-### ¡🚀 Share Your Success! ###
+### ¡🚀 Share Your Success!
 
 **Show off your new skills and inspire others!**
 
@@ -25,7 +25,7 @@
   <img src="https://img.shields.io/badge/Share%20on%20LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" />
 </a>
 
-### 🎯 What's Next? ###
+### 🎯 What's Next?
 **Keep the momentum going!**
 
 <!-- markdownlint-disable-next-line MD013 -->

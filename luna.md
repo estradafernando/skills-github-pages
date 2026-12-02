@@ -4,18 +4,22 @@ title: Luna
 
 [Regresar]({{ '/' | relative_url }})
 
-<h3>La Luna desde España</h3>
+## La Luna desde España
 ![Luna](./fotos/luna2.jpeg)
-<h3>La Luna en Juárez</h3>
+
+## La Luna en Juárez
 ![Luna](./fotos/luna3.jpeg)
-<h3>La Luna entre nubes</h3>
+
+## La Luna entre nubes
 ![Luna](./fotos/luna4.jpeg)
-<h3>La Luna amaneciendo</h3>
+
+## La Luna amaneciendo
 ![Luna](./fotos/luna5.jpeg)
-<h3>La Superluna de noviembre del 26</h3>
+
+## La Superluna de noviembre del 26
 ![Luna](./fotos/luna6.jpeg)
 
-<h3>La Luna en un cielo azul</h3>
+## La Luna en un cielo azul
 ![La Luna en un cielo azul]({{ '/fotos/luna-en-cielo-azul.jpeg' | relative_url }})
 
 [Regresar]({{ '/' | relative_url }})

@@ -6,8 +6,10 @@ title: Atardeceres
 
 ## Un atardecer en el desierto
 ![Atardecer](./fotos/atardecer2.jpeg)
+
 ## Un atardecer en la carretera Interestatal 10
 ![Atardecer](./fotos/atardecer3.jpeg)
+
 ## Un atardecer la costa de España
 ![Atardecer](./fotos/atardecer4.jpeg)
 
