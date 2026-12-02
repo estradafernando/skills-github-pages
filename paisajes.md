@@ -10,7 +10,6 @@ title: Paisajes
 
 ## Atardecer en Ciudad Juárez
 
-
 <!-- markdownlint-disable-next-line MD013 -->
 ![Atardecer en Ciudad Juárez]({{ '/fotos/atardecer-en-ciudad-juarez.jpeg' | relative_url }})
 

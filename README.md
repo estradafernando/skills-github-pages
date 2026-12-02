@@ -6,7 +6,8 @@
 <!-- markdownlint-disable-next-line MD026 -->
 ## 🌟 You've successfully completed the exercise! 🌟
 
-### ¡🚀 Share Your Success!
+<!-- markdownlint-disable-next-line MD026 -->
+### 🚀 Share Your Success!
 
 **Show off your new skills and inspire others!**
 
