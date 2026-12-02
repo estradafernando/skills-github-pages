@@ -35,16 +35,19 @@ jobs:
           node-version: '24'
       - run: npm ci
       - run: npx stylelint "**/*.css" --config ./stylelint.config.mjs --allow-empty-input
-
+      
   enlaces:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3'
           bundler-cache: true
+
       - run: bundle exec jekyll build --baseurl /skills-github-pages
+
       - name: Validar enlaces internos
         run: |
           bundle exec ruby <<'RUBY'
