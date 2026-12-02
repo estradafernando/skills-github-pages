@@ -24,7 +24,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
-      - run: npx eslint "**/*.js"
+      - run: npx eslint --no-error-on-unmatched-pattern "**/*.js"
 
   css:
     runs-on: ubuntu-latest
