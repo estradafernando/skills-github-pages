@@ -34,7 +34,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
-      - run: npx stylelint "**/*.css" --allow-empty-input
+      - run: npx stylelint "**/*.css" --config ./stylelint.config.mjs --ignore-pattern "_site/**"--allow-empty-input
 
   enlaces:
     runs-on: ubuntu-latest
