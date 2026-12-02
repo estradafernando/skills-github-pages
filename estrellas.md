@@ -1,5 +1,6 @@
 ---
 title: Estrellas
+permalink: /estrellas/
 ---
 
 [Regresar]({{ '/' | relative_url }})

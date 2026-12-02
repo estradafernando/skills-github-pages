@@ -1,5 +1,6 @@
 ---
 title: Paisajes
+permalink: /paisajes/
 ---
 
 [Regresar]({{ '/' | relative_url }})
