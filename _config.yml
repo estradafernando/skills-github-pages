@@ -1,6 +1,7 @@
 remote_theme: jekyll/minima@d4d779ad38598f59c04efc11d5ed823131383bd1
 plugins:
   - jekyll-remote-theme
+  - jekill-feed
 title: Mi página
 author:
   name: Fernando
