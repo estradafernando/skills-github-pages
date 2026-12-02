@@ -3,7 +3,8 @@
 <div align="center">
 <img src="https://octodex.github.com/images/welcometocat.png" height="200px" alt="welcome"/>
 
-## 🌟 You've successfully completed the exercise! 🌟 
+<!-- markdownlint-disable-next-line MD026 -->
+## 🌟 You've successfully completed the exercise! 🌟
 
 ### ¡🚀 Share Your Success!
 
@@ -26,6 +27,7 @@
 </a>
 
 ### 🎯 What's Next?
+
 **Keep the momentum going!**
 
 <!-- markdownlint-disable-next-line MD013 -->
