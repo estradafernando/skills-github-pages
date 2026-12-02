@@ -46,7 +46,7 @@ jobs:
           bundler-cache: true
       - run: bundle exec jekyll build --baseurl /skills-github-pages
       - run: >-
-          bundle exec htmlproofer ./_site
+          bundle exec htmlproofer 
           --disable-external
           --assume-extension
-          --swap-urls '^/skills-github-pages/:/'
+          --swap-urls '^/skills-github-pages/:/' ./_site
